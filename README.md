@@ -1,3 +1,5 @@
+Türkçe | [English](README.en.md) | [中文](README.zh.md)
+
 # Merhaba, ben Atakan 👋
 
 **AI & otomasyon meraklısı geliştirici** — ses teknolojileri (TTS, ses klonlama, ses dönüştürme), bilgisayarlı görü ve Telegram botları üzerine projeler geliştiriyorum. Türkiye 🇹🇷
