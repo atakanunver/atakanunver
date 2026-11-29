@@ -1,36 +1,78 @@
-[Türkçe](README.md) | English | [中文](README.zh.md)
+[Türkçe](README.md) | English
 
 # Hi, I'm Atakan 👋
 
-**AI & automation enthusiast developer** — I build projects around voice technology (TTS, voice cloning, voice conversion), computer vision, and Telegram bots. Turkey 🇹🇷
+**Computer Science Teacher & AI/Automation Engineer** — Developing AI voice assistants, offline educational laboratories, digital school platforms, and hardware automations for interactive smart boards and infrastructure at Şehit Murat Ustaoğlu Anatolian High School (Turkey). 🇹🇷
 
-## 🛠 Technologies
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
-
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| [Anime_Reels_tr](https://github.com/atakanunver/Anime_Reels_tr) | End-to-end local AI pipeline that automatically dubs English short videos into Turkish and converts them to anime style (Whisper + F5-TTS + Cartoonization) |
-| [Linux_Face_Recog_Kiosk](https://github.com/atakanunver/Linux_Face_Recog_Kiosk) | Automatic attendance system with face recognition (Flask + OpenCV) 🐰 |
-| [dogum_gunu_hatirlat_telegram](https://github.com/atakanunver/dogum_gunu_hatirlat_telegram) | Telegram bot that sends birthday reminders |
-| [Telegram_Kontrol_Okul_Zili](https://github.com/atakanunver/Telegram_Kontrol_Okul_Zili) | Bot that remotely controls a school bell via Telegram |
-
-## 📊 Stats
+## 🛠 Tech Stack & Tools
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=atakanunver&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atakanunver&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top languages" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PyQt6" />
+  <img src="https://img.shields.io/badge/Gemini%20Live-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini Live" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
 ---
 
-💬 Feel free to open an issue if you have questions or suggestions about my projects!
+## 🏫 Farabi Educational Technology Ecosystem
+
+```mermaid
+flowchart TD
+  subgraph ASISTAN["Smart Board & Artificial Intelligence"]
+    Tahta["🎙️ Farabi Smart Board<br/>(Gemini Live Voice Assistant & HUD)"]
+    Atlas["🌍 Farabi Atlas<br/>(Offline Geography Lab & 3D Globe)"]
+    Arena["🎮 Classroom Arena<br/>(Multiplayer Quiz & Duels)"]
+  end
+
+  subgraph OKUL_YONETIM["School Administration & Operations"]
+    Pano["✋ Touch Attendance & Dashboard<br/>(Live Board Tracking & Siren)"]
+    SMS["📨 SMS Automation<br/>(Absence Notifications via GSM Modem)"]
+    Kelebek["🧾 Butterfly Seating System<br/>(Joint Exam Seating Allocator)"]
+    Progmatik["📅 Progmatik<br/>(OR-Tools CP-SAT Timetable Planner)"]
+  end
+
+  subgraph PORTAL["Digital School & 3D Digital Twin"]
+    Portal["📱 smual.app<br/>(Student, Parent, Teacher PWA Portal)"]
+    Okul3D["🧭 School 3D Twin<br/>(Three.js WebGL Campus Model)"]
+  end
+
+  Monorepo["🏛️ yenifarabi (Central Monorepo)"]
+  Monorepo --- ASISTAN
+  Monorepo --- OKUL_YONETIM
+  Monorepo --- PORTAL
+```
+
+---
+
+## 🚀 Featured Open Source Projects
+
+| Repository | Description | Technologies |
+|---|---|---|
+| [**yenifarabi**](https://github.com/atakanunver/yenifarabi) | Integrated school monorepo: voice-enabled classroom teaching assistant, attendance dashboard, SMS gateway, digital portal, and exams. | Python, FastAPI, PyQt6, Gemini Live, PostgreSQL |
+| [**farabi-atlas**](https://github.com/atakanunver/farabi-atlas) | Offline interactive Turkey & World map laboratory and 3D globe geography games designed for smart boards. | TypeScript, Vite, D3.js, FastAPI, SQLite |
+| [**farabi-tahta**](https://github.com/atakanunver/farabi-tahta) | Interactive user guide and classroom HUD for the Turkish voice AI teaching assistant. | HTML5, CSS3, JavaScript, PyQt6, Gemini Live |
+| [**smual-tanitim**](https://github.com/atakanunver/smual-tanitim) | Mobile-first presentation showcase and screenshot gallery for the [smual.app](https://smual.app) school portal. | HTML5, CSS3, Vanilla JS, PWA |
+| [**tahtayoklama**](https://github.com/atakanunver/tahtayoklama) | Touch-screen classroom attendance client, bell schedule sync (`zil.json`), and administrative monitoring panel. | Python, PyQt6, FastAPI, SQLite WAL |
+| [**progmatik**](https://github.com/atakanunver/progmatik) | Constraint-based automated weekly high school timetable planner using Google OR-Tools CP-SAT. | Python, FastAPI, CP-SAT, React |
+| [**zilsistemi-vitrin**](https://github.com/atakanunver/zilsistemi-vitrin) | Low-spec local school bell automation with Telegram remote control and offline TTS voice announcements. | Python, Telegram API, TTS, Linux |
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=atakanunver&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atakanunver&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</p>
+
+---
+
+💬 Feel free to open an issue or reach out for inquiries and educational technology collaborations!
