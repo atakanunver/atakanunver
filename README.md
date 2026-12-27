@@ -12,7 +12,6 @@ Türkçe | [English](README.en.md)
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PyQt6" />
-  <img src="https://img.shields.io/badge/Gemini%20Live-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini Live" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -27,7 +26,7 @@ Türkçe | [English](README.en.md)
 ```mermaid
 flowchart TD
   subgraph ASISTAN["Akıllı Tahta & Yapay Zekâ"]
-    Tahta["🎙️ Farabi Akıllı Tahta<br/>(Gemini Live Sesli Asistan & HUD)"]
+    Tahta["🎙️ Farabi Akıllı Tahta<br/>(Sesli Asistan & HUD)"]
     Atlas["🌍 Farabi Atlas<br/>(Çevrimdışı Harita Laboratuvarı & 3D Küre)"]
     Arena["🎮 Sınıf Arenası<br/>(HexaFetih & Tahta Düellosu)"]
   end
@@ -44,7 +43,7 @@ flowchart TD
     Okul3D["🧭 Okul 3D İkiz<br/>(Three.js WebGL Yerleşke Modeli)"]
   end
 
-  Monorepo["🏛️ yenifarabi (Merkezi Monorepo)"]
+  Monorepo["🏛️ Farabi (Merkezi Sistem)"]
   Monorepo --- ASISTAN
   Monorepo --- OKUL_YONETIM
   Monorepo --- PORTAL
@@ -52,17 +51,25 @@ flowchart TD
 
 ---
 
-## 🚀 Öne Çıkan Açık Kaynak Projeler
+## 🚀 Öne Çıkan Projeler
 
 | Proje | Açıklama | Teknoloji |
 |---|---|---|
-| [**yenifarabi**](https://github.com/atakanunver/yenifarabi) | Sınıf akıllı tahtalarında çalışan yapay zekâlı sesli ders asistanı, dokunmatik yoklama panosu, SMS otomasyonu, dijital okul ve sınav dağıtım monoreposu. | Python, FastAPI, PyQt6, Gemini Live, PostgreSQL |
-| [**farabi-atlas**](https://github.com/atakanunver/farabi-atlas) | Okul akıllı tahtaları için internet bağlantısı gerektirmeyen çevrimdışı Türkiye/dünya harita laboratuvarı ve beş sınıf oyunu. | TypeScript, Vite, D3.js, FastAPI, SQLite |
-| [**farabi-tahta**](https://github.com/atakanunver/farabi-tahta) | Sınıf akıllı tahtalarında çalışan Türkçe yapay zekâ öğretmen yardımcısının kullanıcı arayüzü, HUD denetimleri ve kullanım kılavuzu. | HTML5, CSS3, JavaScript, PyQt6, Gemini Live |
+| [**farabi-atlas**](https://atakanunver.github.io/farabi-atlas/) | Okul akıllı tahtaları için internet bağlantısı gerektirmeyen çevrimdışı Türkiye/dünya harita laboratuvarı ve beş sınıf oyunu. | TypeScript, Vite, D3.js, FastAPI, SQLite |
+| [**farabi-tahta**](https://github.com/atakanunver/farabi-tahta) | Sınıf akıllı tahtalarında çalışan Türkçe yapay zekâ öğretmen yardımcısının kullanıcı arayüzü, HUD denetimleri ve kullanım kılavuzu. | HTML5, CSS3, JavaScript, PyQt6 |
 | [**smual-tanitim**](https://github.com/atakanunver/smual-tanitim) | [smual.app](https://smual.app) dijital okul portalı için mobil öncelikli PWA tanıtım vitrini ve ekran galerisi. | HTML5, CSS3, Vanilla JS, PWA |
 | [**tahtayoklama**](https://github.com/atakanunver/tahtayoklama) | Akıllı tahtalarda dokunmatik sınıf yoklama istemcisi, zil/ders saati senkronizasyonu (`zil.json`) ve merkezi yönetim panosu. | Python, PyQt6, FastAPI, SQLite WAL |
-| [**progmatik**](https://github.com/atakanunver/progmatik) | Google OR-Tools CP-SAT kısıt programlama çözücülü web tabanlı haftalık okul ders programı planlayıcı. | Python, FastAPI, CP-SAT, React |
+| [**progmatik-tanitim**](https://github.com/atakanunver/progmatik-tanitim) | Google OR-Tools CP-SAT çözücülü web tabanlı haftalık ders programı planlayıcının tanıtımı. | Python, FastAPI, CP-SAT, React |
+| [**cekcoz-tanitim**](https://github.com/atakanunver/cekcoz-tanitim) | Tahtada seçilen sorudan Türkçe sesli çözüm videosu üreten sistemin tanıtımı. | Python, FastAPI, Manim, SymPy |
 | [**zilsistemi-vitrin**](https://github.com/atakanunver/zilsistemi-vitrin) | Düşük donanımlı yerel sunucularda çalışan, Telegram uzaktan kumandalı ve yerel TTS anonslu okul zil sistemi. | Python, Telegram API, TTS, Linux |
+
+---
+
+## 📰 Son Güncellemeler
+
+- **27 Aralık 2026 · Farabi Akıllı Tahta:** Yan çubuk, varsayılan mikrofonsuz mod, sessiz yanıt, yapay zekâ düğmeleri ve PhET deney menüsü. [Ayrıntılar](https://github.com/atakanunver/farabi-tahta#son-güncellemeler)
+
+> Kaynak kodlar herkese açık değildir; bu profilde projelerin tanıtımları yer alır.
 
 ---
 
